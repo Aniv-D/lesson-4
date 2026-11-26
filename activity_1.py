@@ -1,0 +1,9 @@
+tree1=5
+tree2=10
+tree3=15
+tree4=20
+tree5=25
+sum=tree1+tree2+tree3+tree4+tree5
+print(sum)
+average=sum/5
+print(average)
